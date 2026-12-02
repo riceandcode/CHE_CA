@@ -1,4 +1,4 @@
-# ♻️ AI-Based Waste Classification System
+# EcoSort AI — Waste Classification System
 
 ### Environmental Studies — CA1 Project
 
@@ -31,8 +31,8 @@ This project addresses that gap by using a machine learning image classification
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/riceandcode/CHE_CA.git
+cd CHE_CA
 ```
 
 ### 2. Create and activate a virtual environment
